@@ -1,0 +1,47 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 03:58:33,898 [    INFO] Validating 15 files
+2026-12-13 03:58:42,192 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:58:43,067 [    INFO] [1/15] sub-M4-session2/sub-M4-session2_behavior.nwb: 1 issue
+2026-12-13 03:58:43,682 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:58:43,774 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:58:43,892 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:58:44,196 [    INFO] [2/15] sub-M3-session3/sub-M3-session3_behavior.nwb: 1 issue
+2026-12-13 03:58:44,348 [    INFO] [3/15] sub-M3-session2/sub-M3-session2_behavior.nwb: 1 issue
+2026-12-13 03:58:44,396 [    INFO] [4/15] sub-M2-session2/sub-M2-session2_behavior.nwb: OK
+2026-12-13 03:58:44,443 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:58:44,731 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:58:44,923 [    INFO] [5/15] sub-M5-session1/sub-M5-session1_behavior.nwb: 1 issue
+2026-12-13 03:58:45,055 [    INFO] [6/15] sub-M3-session1/sub-M3-session1_behavior.nwb: 1 issue
+2026-12-13 03:58:45,062 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:58:45,083 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 03:58:45,290 [    INFO] [7/15] sub-M1-session1/sub-M1-session1_behavior.nwb: OK
+2026-12-13 03:58:45,570 [    INFO] [8/15] sub-M5-session2/sub-M5-session2_behavior.nwb: 1 issue
+2026-12-13 03:58:45,645 [    INFO] [9/15] sub-M4-session1/sub-M4-session1_behavior.nwb: 1 issue
+2026-12-13 03:58:46,125 [    INFO] [10/15] sub-M1-session3/sub-M1-session3_behavior.nwb: OK
+2026-12-13 03:58:46,325 [    INFO] [11/15] sub-M2-session3/sub-M2-session3_behavior.nwb: OK
+2026-12-13 03:58:46,332 [    INFO] [12/15] sub-M1-session2/sub-M1-session2_behavior.nwb: OK
+2026-12-13 03:58:46,712 [    INFO] [13/15] sub-M5-session3/sub-M5-session3_behavior.nwb: 1 issue
+2026-12-13 03:58:46,952 [    INFO] [14/15] sub-M4-session3/sub-M4-session3_behavior.nwb: 1 issue
+2026-12-13 03:58:47,001 [    INFO] [15/15] sub-M2-session1/sub-M2-session1_behavior.nwb: OK
+2026-12-13 03:58:48,187 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 24
+By severity:
+  WARNING: 9
+  INFO: 15
+By validator:
+  dandi: 15
+  nwbinspector: 9
+By standard:
+  DANDI-LAYOUT: 15
+  N/A: 9
+2026-12-13 03:58:48,187 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.58.31Z-3856.log
+2026-12-13 03:58:48,862 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-03.58.48Z-8960.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
